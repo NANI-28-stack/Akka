@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Akka ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Arial,sans-serif;min-height:100vh;overflow-x:hidden;color:#fff;background:linear-gradient(135deg,#7b0b3b,#e91e63,#ff8a65)}
+#intro{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#ffcc80 0,#e91e63 35%,#6a0035 100%)}
+.intro-box{width:min(100%,1050px);padding:30px;border:1px solid rgba(255,255,255,.35);border-radius:30px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);box-shadow:0 20px 60px rgba(0,0,0,.35);display:grid;grid-template-columns:1fr 1.2fr;gap:25px;align-items:center}
+.intro-text h1{font-size:clamp(34px,5vw,60px);margin:10px 0;color:#ffe8a3}
+.intro-text h2{font-size:clamp(20px,3vw,30px)}
+.intro-text p{font-size:18px;line-height:1.7;margin-top:12px}
+.lock{font-size:70px;animation:pulse 1.4s infinite}
+.open-btn,.surprise-btn{margin-top:25px;padding:15px 30px;border:0;border-radius:35px;background:#fff;color:#e91e63;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 7px 25px rgba(0,0,0,.25);transition:.25s}
+.open-btn:hover,.surprise-btn:hover{transform:scale(1.06)}
+.hero-img{width:100%;max-height:560px;object-fit:cover;border-radius:24px;box-shadow:0 12px 40px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.6)}
+#main{display:none;min-height:100vh;padding:35px 16px 60px;text-align:center;position:relative;background:linear-gradient(135deg,#ffb07c,#ff7096,#e91e63)}
+.container{width:min(100%,1000px);margin:auto}
+.rakhi{width:145px;height:145px;margin:10px auto 18px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#fff 5%,#ffd700 11%,#ff69b4 25%,#ffd700 40%,#e91e63 56%,#ffb6c1 70%,transparent 72%);box-shadow:0 0 25px #fff,0 0 55px #ffd700;animation:spin 8s linear infinite,glow 2s ease-in-out infinite alternate}
+.rakhi:before{content:"🪢";font-size:55px}
+h1.main-title{font-size:clamp(35px,6vw,58px);text-shadow:0 4px 15px rgba(0,0,0,.25)}
+.subtitle{font-size:clamp(22px,4vw,32px);margin:10px 0 25px}
+.content-card{background:rgba(255,255,255,.88);color:#5a1630;border-radius:25px;padding:28px;text-align:left;box-shadow:0 12px 35px rgba(0,0,0,.2);margin:20px 0;line-height:1.8;font-size:18px}
+.content-card h3{text-align:center;color:#d81b60;font-size:28px;margin-bottom:15px}
+.website-img{width:100%;max-height:750px;object-fit:contain;background:#fff;border-radius:22px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+
+.upload-card{background:rgba(255,255,255,.88);color:#5a1630;border-radius:25px;padding:25px;margin:25px 0;box-shadow:0 12px 35px rgba(0,0,0,.2)}
+.upload-card h3{color:#d81b60;margin-bottom:8px;font-size:25px}
+.upload-card p{margin-bottom:15px}
+.upload-btn{display:inline-block;padding:13px 24px;border-radius:30px;background:#e91e63;color:#fff;font-weight:700;cursor:pointer}
+.uploaded-photo-wrap{display:none;margin-top:20px}
+.uploaded-photo-wrap img{width:100%;max-height:600px;object-fit:contain;border-radius:20px;border:4px solid #ffd166;background:#fff}
+.secret{display:none;background:linear-gradient(135deg,#7b0b3b,#b0004f);color:#fff;border:2px solid #ffd166;border-radius:25px;padding:28px;margin-top:25px;line-height:1.8;font-size:19px;box-shadow:0 12px 35px rgba(0,0,0,.25);animation:appear 1s ease}
+.heart,.confetti,.firework{position:fixed;pointer-events:none;z-index:100}
+.heart{bottom:-40px;font-size:25px;animation:float 5s linear forwards}
+.confetti{top:-20px;width:9px;height:15px;animation:fall 4s linear forwards}
+.firework{width:7px;height:7px;border-radius:50%;animation:explode 1s ease-out forwards}
+@keyframes pulse{50%{transform:scale(1.12)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes glow{to{box-shadow:0 0 35px #fff,0 0 75px #ffd700}}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@keyframes explode{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+@media(max-width:760px){
+ .intro-box{grid-template-columns:1fr;padding:22px}
+ .intro-box .hero-img{max-height:430px}
+ .content-card{font-size:17px;padding:22px}
+}
+</style>
+</head>
+<body>
+
+<section id="intro">
+  <div class="intro-box">
+    <div class="intro-text">
+      <div class="lock">🔐</div>
+      <h2>Open Only If...</h2>
+      <h1>You Really Love Your Thammudu ❤️</h1>
+      <p>This little surprise is specially made for my beautiful Akka. 🥹💖</p>
+      <button class="open-btn" onclick="openWebsite()">❤️ I Love My Thammudu ❤️</button>
+      <p>Tap to open your Rakhi surprise ✨</p>
+    </div>
+    <img class="hero-img" src="akka-rakhi.jpg" alt="Akka and Thammudu Rakhi family artwork">
+  </div>
+</section>
+
+<section id="main">
+  <div class="container">
+    <div class="rakhi"></div>
+    <h1 class="main-title">Happy Raksha Bandhan ❤️</h1>
+    <div class="subtitle">To My Dear Akka 👩🏻💖</div>
+
+    <div class="content-card">
+      <h3>💖 Dear Akka 💖</h3>
+      <p>We may fight over silly things, tease each other, and sometimes annoy each other... 😂❤️</p>
+      <p>But no matter what happens, you will always have a very special place in my heart. 🥹</p>
+      <p>You are not just my sister. You are someone who has always cared for me, supported me, and made so many beautiful memories with me. 🤗❤️</p>
+      <p>Life may change. We may grow older. We may become busy with our own lives. But one thing will never change...</p>
+      <p><strong>You will always be my precious Akka. ❤️</strong></p>
+      <p>Whenever you need me, I'll always be there for you. Not only as your brother, but as your forever Thammudu. 🤝❤️</p>
+      <p style="text-align:center"><strong>🪢 Happy Raksha Bandhan, Akka! 🪢</strong></p>
+    </div>
+
+    <img class="website-img" src="akka-rakhi.jpg" alt="Rakhi family picture">
+
+    
+    <div class="upload-card">
+      <h3>📸 Add Another Memory ❤️</h3>
+      <p>Choose a photo from your device. It will appear only on that device.</p>
+      <label class="upload-btn" for="photoUpload">📷 Choose Photo</label>
+      <input id="photoUpload" type="file" accept="image/*" hidden>
+      <div id="uploadedPhotoWrap" class="uploaded-photo-wrap">
+        <img id="uploadedPhoto" alt="Your selected memory">
+      </div>
+    </div>
+
+<button class="surprise-btn" onclick="showSurprise()">🎁 One More Surprise</button>
+
+    <div id="secret" class="secret">
+      💖 <strong>Dear Akka</strong> 💖<br><br>
+      If I could give you one thing in life, I would give you the ability to see yourself through my eyes.
+      <br><br>
+      Then you would know how special you really are to me. 🥹❤️
+      <br><br>
+      No matter where life takes us...
+      <br><br>
+      <strong>Your Thammudu will always be there for you. 🤝❤️</strong>
+      <br><br>
+      You can fight with me, tease me, and even annoy me 😂❤️
+      <br><br>
+      But you can never get rid of your Thammudu! 😜😂
+      <br><br>
+      🪢❤️ <strong>Happy Rakhi, My Lovely Akka! ❤️</strong> ❤️🪢
+    </div>
+  </div>
+</section>
+
+<script>
+
+document.getElementById("photoUpload").addEventListener("change", function(event){
+  const file = event.target.files && event.target.files[0];
+  if(!file) return;
+  if(!file.type.startsWith("image/")) return;
+
+  const reader = new FileReader();
+  reader.onload = function(e){
+    document.getElementById("uploadedPhoto").src = e.target.result;
+    document.getElementById("uploadedPhotoWrap").style.display = "block";
+  };
+  reader.readAsDataURL(file);
+});
+
+function openWebsite(){
+  document.getElementById("intro").style.display="none";
+  document.getElementById("main").style.display="block";
+  celebrate();
+}
+function showSurprise(){
+  document.getElementById("secret").style.display="block";
+  celebrate();
+}
+function heart(){
+  const e=document.createElement("div"); e.className="heart";
+  e.textContent=["❤️","💖","💕","💗","💓","💞"][Math.floor(Math.random()*6)];
+  e.style.left=Math.random()*100+"%";
+  e.style.fontSize=(18+Math.random()*25)+"px";
+  e.style.animationDuration=(4+Math.random()*3)+"s";
+  document.body.appendChild(e); setTimeout(()=>e.remove(),7000);
+}
+function confetti(){
+  const e=document.createElement("div"); e.className="confetti";
+  const c=["#ff0a54","#ffd166","#06d6a0","#4cc9f0","#fff","#ff69b4"];
+  e.style.background=c[Math.floor(Math.random()*c.length)];
+  e.style.left=Math.random()*100+"%";
+  e.style.animationDuration=(2+Math.random()*3)+"s";
+  document.body.appendChild(e); setTimeout(()=>e.remove(),5000);
+}
+function firework(){
+  const cx=Math.random()*innerWidth, cy=Math.random()*innerHeight*.55;
+  for(let i=0;i<40;i++){
+    const e=document.createElement("div"); e.className="firework";
+    e.style.left=cx+"px"; e.style.top=cy+"px";
+    const a=Math.random()*Math.PI*2, d=60+Math.random()*120;
+    e.style.setProperty("--x",Math.cos(a)*d+"px");
+    e.style.setProperty("--y",Math.sin(a)*d+"px");
+    e.style.background=["#fff","#ffd700","#ff4f81","#00ffff","#ff69b4"][Math.floor(Math.random()*5)];
+    document.body.appendChild(e); setTimeout(()=>e.remove(),1000);
+  }
+}
+function celebrate(){
+  for(let i=0;i<90;i++) setTimeout(confetti,i*30);
+  for(let i=0;i<8;i++) setTimeout(firework,i*450);
+  for(let i=0;i<20;i++) setTimeout(heart,i*150);
+}
+setInterval(heart,1000);
+</script>
+</body>
+</html>
